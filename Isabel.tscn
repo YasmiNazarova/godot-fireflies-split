@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://ce27l4mf167cm"]
+
+[ext_resource type="Script" uid="uid://c3cfabyjpcwcr" path="res://isabel.gd" id="1_8xvj1"]
+[ext_resource type="Texture2D" uid="uid://byf6eym4pyns3" path="res://героиня.png" id="1_wriei"]
+[ext_resource type="Script" uid="uid://s7tcqw2ibqgd" path="res://fireflies.gd" id="3_djrq5"]
+[ext_resource type="PackedScene" uid="uid://c6ngaenxn1kks" path="res://Firefly.tscn" id="4_n1obw"]
+
+[node name="Isabel" type="CharacterBody2D" unique_id=455869243]
+position = Vector2(587, 358)
+script = ExtResource("1_8xvj1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1398376884]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1782873041]
+position = Vector2(566, 335)
+scale = Vector2(0.38054666, 0.38054666)
+texture = ExtResource("1_wriei")
+
+[node name="FirefliesGroup" type="Node2D" parent="." unique_id=378435442]
+position = Vector2(438, 293)
+script = ExtResource("3_djrq5")
+
+[node name="Firefly" parent="FirefliesGroup" unique_id=1823000892 instance=ExtResource("4_n1obw")]
+position = Vector2(218, 27)
+
+[node name="Firefly2" parent="FirefliesGroup" unique_id=373776842 instance=ExtResource("4_n1obw")]
+position = Vector2(159, -130)
+
+[node name="Firefly3" parent="FirefliesGroup" unique_id=4304202 instance=ExtResource("4_n1obw")]
+position = Vector2(42, -82)
+
+[node name="Firefly4" parent="FirefliesGroup" unique_id=345161260 instance=ExtResource("4_n1obw")]
+position = Vector2(194, -57)
+
+[node name="Firefly5" parent="FirefliesGroup" unique_id=1688642036 instance=ExtResource("4_n1obw")]
+position = Vector2(94, -134)
+
+[node name="Firefly6" parent="FirefliesGroup" unique_id=1120381833 instance=ExtResource("4_n1obw")]
+position = Vector2(119, -169)
+
+[node name="Firefly7" parent="FirefliesGroup" unique_id=923299413 instance=ExtResource("4_n1obw")]
+position = Vector2(217, 87)
+
+[node name="Firefly8" parent="FirefliesGroup" unique_id=1181198108 instance=ExtResource("4_n1obw")]
+position = Vector2(15, 78)
+
+[node name="Firefly9" parent="FirefliesGroup" unique_id=1204662392 instance=ExtResource("4_n1obw")]
+position = Vector2(226, -100)
+
+[node name="SplitGroup" type="Node2D" parent="." unique_id=133193337]
+position = Vector2(348, 99)
+
+[node name="SplitCamera" type="Camera2D" parent="SplitGroup" unique_id=280433435]
+position = Vector2(47, 97)
+
+[node name="IsabelCamera" type="Camera2D" parent="." unique_id=1000082539]

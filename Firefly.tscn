@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c6ngaenxn1kks"]
+
+[ext_resource type="Script" uid="uid://bv0ehufho4tem" path="res://firefly.gd" id="1_a1sq8"]
+[ext_resource type="Texture2D" uid="uid://p2rnun0d3sfg" path="res://circle.svg" id="2_sdgae"]
+
+[node name="Firefly" type="Node2D" unique_id=1823000892]
+position = Vector2(134, 91)
+script = ExtResource("1_a1sq8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=322668542]
+texture = ExtResource("2_sdgae")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=393849207]
+modulate = Color(1, 1, 0, 1)
+self_modulate = Color(1, 1, 0.07450981, 1)
+amount = 5
+emission_shape = 1
+emission_sphere_radius = 56.86
+spread = 180.0
+angular_velocity_max = 451.43
+tangential_accel_min = 21.43
+tangential_accel_max = 21.43
+damping_min = 25.0
+damping_max = 25.0
+scale_amount_min = 2.0
+scale_amount_max = 10.0
